@@ -1,55 +1,109 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- Sync Impact Report:
+Version change: 1.0.0 → 1.1.0
+List of modified principles: All principles updated and refined.
+Added sections: Project Overview, Modules / Chapters, Not Covering, Chapter Template Example (as Chapter Guidelines)
+Removed sections: None
+Templates requiring updates:
+- .specify/templates/plan-template.md: ⚠ pending
+- .specify/templates/spec-template.md: ⚠ pending
+- .specify/templates/tasks-template.md: ⚠ pending
+- .specify/templates/commands/sp.constitution.md: ⚠ pending
+Follow-up TODOs: TODO(RATIFICATION_DATE): Needs to be determined.
+-->
+# AI/Spec-Driven Book on Physical AI & Humanoid Robotics Constitution
+
+## Project Overview
+
+**Target Audience**:
+Students, educators, and researchers with intermediate-to-advanced knowledge of AI and robotics.
+
+**Focus**:
+Bridging the digital brain and the physical body through Physical AI systems. Practical applications in humanoid robots, simulations, and real-world deployment.
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Accuracy
+Verify all AI, robotics, and software development concepts against authoritative sources.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Clarity
+Communicate clearly to readers with intermediate-to-advanced knowledge of AI and robotics.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Engagement
+Use examples, diagrams, tables, and real-world applications to illustrate concepts.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Rigor
+Prioritize peer-reviewed papers, official standards, and reputable textbooks.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Consistency
+Maintain uniform terminology, formatting, and style across all chapters.
 
-### [PRINCIPLE_6_NAME]
+## Key Standards
 
+- All factual claims must be traceable to reliable sources.
+- Citation format: APA style.
+- Source types: Minimum 40% peer-reviewed articles; remaining from official docs, textbooks, or authoritative blogs.
+- Plagiarism: 0% tolerance before submission.
+- Writing clarity: Flesch-Kincaid grade 10-12 readability.
+- Include visuals (diagrams, tables, code snippets) when applicable.
+- Each chapter must include a summary, key takeaways, and references.
 
-[PRINCIPLE__DESCRIPTION]
+## Constraints
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+- Total word count: 15,000–20,000 words.
+- Minimum 30 sources cited.
+- Deliverable format: Markdown (for Docusaurus), optional PDF for offline reading.
+- Hardware/software setup references included (ROS 2, NVIDIA Isaac, Jetson Kits, Gazebo, Unity, LIDAR/IMU sensors).
+- Timeline: Capstone-ready content for simulated humanoid by end of book.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Success Criteria
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+- Explains Physical AI principles and embodied intelligence.
+- Demonstrates ROS 2, Gazebo, Unity, NVIDIA Isaac usage.
+- Shows integration of LLMs for conversational robotics.
+- Includes visuals: diagrams, tables, code snippets, and simulated robot workflows.
+- Provides clear, traceable references (APA style, 40%+ peer-reviewed).
+- Chapters deployable to Docusaurus and GitHub Pages.
+- All content fact-checked, plagiarism-free, and suitable for target audience.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Modules / Chapters
+
+- Introduction to Physical AI & Humanoid Robotics
+- The Robotic Nervous System (ROS 2)
+- The Digital Twin (Gazebo & Unity)
+- The AI-Robot Brain (NVIDIA Isaac)
+- Vision-Language-Action (VLA)
+- Capstone: Autonomous Humanoid
+
+## Chapter Guidelines
+
+- Chapter structure: Introduction → Core concepts → Examples → Summary → References.
+- Purpose: [Why this chapter matters for Physical AI learning]
+- Scope: [Modules covered, skills taught, hardware/software requirements]
+- Content Requirements:
+  - Number of words: [X–Y]
+  - Visuals: diagrams, tables, simulation screenshots
+  - References: APA, traceable
+  - Step-by-step guidance for simulations, where applicable
+  - Hands-on examples using ROS 2, NVIDIA Isaac, or Unity
+- Subsections:
+  1. [Topic 1]
+  2. [Topic 2]
+  ...
+  N. Summary & Key Takeaways
+- Success Criteria:
+  - Learning outcomes achieved
+  - Visuals included and properly referenced
+  - Chapter ready for Docusaurus + GitHub Pages
+  - Fact-checking and plagiarism compliance
+
+## Not Covering (Exclusions)
+
+- Commercial vendor comparisons beyond recommended hardware.
+- Full ethical discussions (optional appendix).
+- Cloud setup cost calculations beyond general recommendations.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other project practices. Amendments require documentation, approval, and a migration plan.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.1.0 | **Ratified**: TODO(RATIFICATION_DATE): Needs to be determined. | **Last Amended**: 2025-12-06
